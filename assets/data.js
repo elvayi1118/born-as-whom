@@ -518,7 +518,7 @@ const DATA = {
     enterMain: '抽一次出生',
     enterMainSub: '随机地区、家庭、秘密与生死判定',
     casesTitle: '案例模式',
-    casesNote: '固定剧本，属性与结局预设，不计入统计。不是再玩一次，是看一份东西。',
+    casesNote: '固定剧本，属性与结局预设，不计入统计。',
     birthTitle: '出生记录',
     birthNoChoice: '你没有选择以上任何一项。',
     birthEnter: '开始',
